@@ -60,4 +60,5 @@ The changelog documents coverage and source-policy changes. Those changes must b
 
 Full table and method: https://keepokey.com/pages/fall-alert-index?utm_source=githubpages&utm_medium=dataset&utm_campaign=dagitim-2026-11
 
+- [Does a fall detection watch need a smartphone nearby?](does-a-fall-detection-watch-need-a-smartphone-nearby)
 KeepOkey. (2026). KeepOkey Fall Alert Index — November 2026 (Version 2.0.2). https://doi.org/10.5281/zenodo.24417882.
